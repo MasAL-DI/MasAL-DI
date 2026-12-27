@@ -1,6 +1,6 @@
 <h1 align="center">Halo, saya Aldiansyah Saputra 👋</h1>
 <p align="center">
-  <b>Mahasiswa IT | IT Support, Automation & Web Development</b>
+  <b>Mahasiswa Teknik Komputer | Tertarik DI Bidang IT Support, Automation & Web Development</b>
 </p>
 
 <p align="center">
