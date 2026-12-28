@@ -18,11 +18,10 @@
 ---
 
 ### 🧑‍💻 Tentang Saya
-Saya adalah mahasiswa IT yang tertarik membangun solusi praktis untuk mempermudah pekerjaan sehari-hari—mulai dari **IT Support & System Automation** hingga pengembangan aplikasi **Web** dan **Computer Vision**.
+Saya adalah mahasiswa Teknik Komputer yang tertarik membangun solusi praktis untuk mempermudah pekerjaan sehari-hari—mulai dari **IT Support & System Automation** hingga pengembangan aplikasi **Web** dan **Computer Vision**.
 
 - 🔭 Saat ini sedang mengembangkan **[it-rmm](https://github.com/MasAL-DI/it-rmm)** — aplikasi *monitoring* & *quick-fix* ringan berbasis Rust untuk IT Support skala kecil.
 - 🌱 Sedang mendalami **Rust**, **System Programming**, dan **Web Development**.
-- 💬 Terbuka untuk diskusi seputar IT Support, otomasi, dan kolaborasi proyek.
 
 ---
 
